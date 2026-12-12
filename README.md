@@ -115,4 +115,62 @@ Git · GitHub · VS Code · Cloudflare · Vercel · Microsoft Excel
                 │
                 ▼
      ☁️ CLOUDFLARE / CLOUD DEPLOY
-🔥 Featured Projects🌐 Personal Developer PortfolioHigh-Tech Dark-Themed React Portfolio🧰 TechnologiesReact · Vite · Tailwind CSS · Cloudflare📌 HighlightsDesigned a dark-themed, high-tech developer portfolio with ambient cyan glow and grid aesthetics.Built interactive project filtering (All, Full-Stack App, No-Code / CMS) and responsive layouts.Deployed on Cloudflare for fast global edge delivery.📋 ClientDesk — Client Inquiry & Status HubFull-Stack Inquiry Management Application🧰 TechnologiesReact · Vite · Tailwind CSS · Node.js · Express.js · Neon PostgreSQL📌 HighlightsBuilt an end-to-end client inquiry and workflow management dashboard.Implemented full CRUD operations (create, filter, status updates, and delete workflows).Connected Express REST APIs with a Neon PostgreSQL database for persistent record tracking.🛒 WordPress, Elementor & Shopify BuildsBusiness Websites & E-Commerce Storefronts🧰 TechnologiesWordPress · Elementor · Shopify · Responsive UI📌 HighlightsCreated clean, responsive websites for service businesses and educational platforms.Built structured product catalogs, landing pages, and mobile-friendly layouts for rapid client launch.⚡ Current & Upcoming Build🍽️ Restaurant Full-Stack Web AppMenu Ordering & Kitchen Status Workflow PlatformA full-stack restaurant web application designed for seamless digital menu browsing, order placement, and real-time order status tracking.🧰 Technology StackReact · Vite · Tailwind CSS · Node.js · Express.js · PostgreSQL🚀 Planned Features🍔 Categorized digital menu & cart system📝 Customer order submission & table/takeaway notes👨‍🍳 Kitchen status board (Pending → Preparing → Ready)🗄️ PostgreSQL persistence with RESTful backend APIs🧠 Currently Focusing OnAreaCurrent Focus🌐 Full-StackBuilding production-ready PERN applications🗄️ DatabaseRelational schema design & PostgreSQL queries🛒 E-CommerceCustom Shopify & Elementor client solutions🚀 FreelancingDelivering high-value web projects on Fiverr & Upwork🎯 Development PhilosophyPlan → Design → Build → Test → Deploy → Improve"Clean code, fast performance, and practical design that helps businesses grow."📈 GitHub Statistics🔥 GitHub Streak📊 Contribution Activity📫 Let's Connect💙 Thanks for visiting my profile!Building with Code & No-Code • Powered by Consistency 🚀
+🔥 Featured Projects
+🌐 Personal Developer Portfolio
+    High-Tech Dark-Themed React Portfolio
+🧰 Technologies
+  React · Vite · Tailwind CSS · Cloudflare
+📌 Highlights
+  Designed a dark-themed, high-tech developer portfolio with ambient cyan glow      and grid aesthetics.
+  Built interactive project filtering (All, Full-Stack App, No-Code / CMS) and      responsive layouts.
+  Deployed on Cloudflare for fast global edge delivery.
+
+📋 ClientDesk — Client Inquiry & Status Hub
+  Full-Stack Inquiry Management Application
+
+🧰 Technologies
+  React · Vite · Tailwind CSS · Node.js · Express.js · Neon PostgreSQL
+📌 Highlights
+  Built an end-to-end client inquiry and workflow management dashboard.
+  Implemented full CRUD operations (create, filter, status updates, and delete      workflows).
+  Connected Express REST APIs with a Neon PostgreSQL database for persistent         record tracking.
+
+🛒 WordPress, Elementor & Shopify Builds
+  Business Websites & E-Commerce Storefronts
+🧰 Technologies
+  WordPress · Elementor · Shopify · Responsive UI
+📌 Highlights
+  Created clean, responsive websites for service businesses and educational         platforms.
+  Built structured product catalogs, landing pages, and mobile-friendly layouts     for rapid client launch.
+
+⚡ Current & Upcoming Build
+🍽️ Restaurant Full-Stack Web App
+Menu Ordering & Kitchen Status Workflow Platform
+  A full-stack restaurant web application designed for seamless digital menu       browsing, order placement, and real-time order status tracking.
+🧰 TechnologyvStack
+  React · Vite · Tailwind CSS · Node.js · Express.js · PostgreSQL
+🚀 Planned Features
+  🍔 Categorized digital menu & cart system
+  📝 Customer order submission & table/takeaway notes
+  👨‍🍳 Kitchen status board (Pending → Preparing → Ready)
+  🗄️ PostgreSQL persistence with RESTful backend APIs
+
+🧠 Currently Focusing On
+  Area              Current Focus
+🌐 Full-Stack        Building production-ready PERN applications
+🗄️ Database          Relational schema design & PostgreSQL queries
+🛒 E-Commerce        Custom Shopify & Elementor client solutions
+🚀 Freelancing        Delivering high-value web projects on Fiverr & Upwork
+
+
+🎯 Development Philosophy
+Plan → Design → Build → Test → Deploy → Improve
+  "Clean code, fast performance, and practical design that helps businesses         grow."
+
+  📈 GitHub Statistics
+    🔥 GitHub Streak
+    📊 Contribution Activity
+    📫 Let's Connect
+
+💙 Thanks for visiting my profile!
+Building with Code & No-Code • Powered by Consistency 🚀
